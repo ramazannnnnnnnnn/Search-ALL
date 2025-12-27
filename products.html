@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search ALL - Товары</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<link rel="stylesheet" href="stil.css">
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-search"></i>
+                    <span>Search ALL</span>
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="products.html" class="nav-link active">Товары</a>
+                    <a href="cart.html" class="nav-link">Корзина</a>
+                    <a href="about.html" class="nav-link">О проекте</a>
+                </nav>
+                
+                <div class="header-actions">
+                    <a href="cart.html" class="cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Поиск и фильтры -->
+    <section class="products-hero">
+        <div class="container">
+            <h1 class="page-title">Каталог товаров</h1>
+            <p class="page-subtitle">Более 1 000 000 товаров в одном месте</p>
+            
+            <div class="products-search">
+                <div class="search-box">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" class="search-input" placeholder="Поиск товаров...">
+                    <button class="search-btn">Найти</button>
+                </div>
+                
+                <div class="filters">
+                    <select class="filter-select">
+                        <option value="">Все категории</option>
+                        <option value="computers">Компьютеры</option>
+                        <option value="electronics">Электроника</option>
+                        <option value="home">Для дома</option>
+                        <option value="accessories">Аксессуары</option>
+                    </select>
+                    
+                    <select class="filter-select">
+                        <option value="">Сортировка</option>
+                        <option value="price-asc">По цене (дешевые)</option>
+                        <option value="price-desc">По цене (дорогие)</option>
+                        <option value="popular">Популярные</option>
+                        <option value="new">Новинки</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Сетка товаров -->
+    <section class="products-listing">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Товары будут добавляться динамически -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://ir.ozone.ru/s3/multimedia-1-x/7092872277.jpg" alt="Игровой ПК">
+                        <div class="product-badge sale">-22%</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Игровой ПК с RGB подсветкой</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">4.5 (128)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">155 000 ₽</span>
+                            <span class="old-price">200 000 ₽</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="window.location.href='cart.html'">
+                            <i class="fas fa-shopping-cart"></i>
+                            В корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Добавьте больше товаров по аналогии -->
+            </div>
+            
+            <!-- Пагинация -->
+            <div class="pagination">
+                <a href="#" class="page-link active">1</a>
+                <a href="#" class="page-link">2</a>
+                <a href="#" class="page-link">3</a>
+                <a href="#" class="page-link">4</a>
+                <a href="#" class="page-link">5</a>
+                <span class="page-link">...</span>
+                <a href="#" class="page-link">10</a>
+                <a href="#" class="page-link next">→</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-search"></i>
+                        <span>Search ALL</span>
+                    </div>
+                    <p class="footer-text">AI-агрегатор товаров с умным поиском. Находите всё в одном месте.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Навигация</h4>
+                    <a href="index.html" class="footer-link">Главная</a>
+                    <a href="products.html" class="footer-link">Товары</a>
+                    <a href="cart.html" class="footer-link">Корзина</a>
+                    <a href="about.html" class="footer-link">О проекте</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Помощь</h4>
+                    <a href="#" class="footer-link">Доставка и оплата</a>
+                    <a href="#" class="footer-link">Гарантия</a>
+                    <a href="#" class="footer-link">Контакты</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Контакты</h4>
+                    <p><i class="fas fa-envelope"></i> support@searchall.ru</p>
+                    <p><i class="fas fa-phone"></i> 8-988-128-54-72</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+               
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

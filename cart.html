@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search ALL - Корзина</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<link rel="stylesheet" href="stil.css">
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-search"></i>
+                    <span>Search ALL</span>
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="products.html" class="nav-link">Товары</a>
+                    <a href="cart.html" class="nav-link active">Корзина</a>
+                    <a href="about.html" class="nav-link">О проекте</a>
+                </nav>
+                
+                <div class="header-actions">
+                    <a href="cart.html" class="cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Заголовок корзины -->
+    <section class="cart-header">
+        <div class="container">
+            <h1 class="page-title">Корзина покупок</h1>
+            <p class="page-subtitle">3 товара на сумму 156 780 ₽</p>
+        </div>
+    </section>
+
+    <!-- Содержимое корзины -->
+    <section class="cart-content">
+        <div class="container">
+            <div class="cart-layout">
+                <!-- Список товаров -->
+                <div class="cart-items">
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="https://ir.ozone.ru/s3/multimedia-1-x/7092872277.jpg" alt="Игровой ПК">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title">Игровой ПК с RGB подсветкой</h3>
+                            <p class="item-sku">Артикул: PC-001</p>
+                            <div class="item-actions">
+                                <button class="quantity-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="quantity-btn plus">+</button>
+                                <button class="remove-btn">
+                                    <i class="fas fa-trash"></i> Удалить
+                                </button>
+                            </div>
+                        </div>
+                        <div class="item-price">
+                            <div class="current-price">155 000 ₽</div>
+                            <div class="old-price">200 000 ₽</div>
+                        </div>
+                    </div>
+                    
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="https://avatars.mds.yandex.net/i?id=c928d3c44231252b2c662e65879ee969_l-16273769-images-thumbs&n=13" alt="Бутылка для воды">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title">Бутылка для воды пластиковая</h3>
+                            <p class="item-sku">Артикул: BOT-001</p>
+                            <div class="item-actions">
+                                <button class="quantity-btn minus">-</button>
+                                <span class="quantity">2</span>
+                                <button class="quantity-btn plus">+</button>
+                                <button class="remove-btn">
+                                    <i class="fas fa-trash"></i> Удалить
+                                </button>
+                            </div>
+                        </div>
+                        <div class="item-price">
+                            <div class="current-price">890 ₽</div>
+                        </div>
+                    </div>
+                    
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="https://avatars.mds.yandex.net/get-mpic/15199813/2a0000019832226276f710729bc0b3aeb5a2/orig" alt="Флешка">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title">Флешка 32GB 3 в 1</h3>
+                            <p class="item-sku">Артикул: USB-001</p>
+                            <div class="item-actions">
+                                <button class="quantity-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="quantity-btn plus">+</button>
+                                <button class="remove-btn">
+                                    <i class="fas fa-trash"></i> Удалить
+                                </button>
+                            </div>
+                        </div>
+                        <div class="item-price">
+                            <div class="current-price">1 290 ₽</div>
+                            <div class="old-price">1 590 ₽</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Итого -->
+                <div class="cart-summary">
+                    <h3 class="summary-title">Ваш заказ</h3>
+                    
+                    <div class="summary-row">
+                        <span>Товары (4 шт.)</span>
+                        <span>157 180 ₽</span>
+                    </div>
+                    
+                    <div class="summary-row">
+                        <span>Скидка</span>
+                        <span class="discount">-46 400 ₽</span>
+                    </div>
+                    
+                    <div class="summary-row">
+                        <span>Доставка</span>
+                        <span class="free">Бесплатно</span>
+                    </div>
+                    
+                    <div class="summary-total">
+                        <span>Итого к оплате</span>
+                        <span class="total-price">156 780 ₽</span>
+                    </div>
+                    
+                    <button class="checkout-btn" onclick="window.location.href='checkout.html'">
+                        <i class="fas fa-lock"></i>
+                        Перейти к оформлению
+                    </button>
+                    
+                    <div class="cart-promo">
+                        <input type="text" class="promo-input" placeholder="Промокод">
+                        <button class="promo-btn">Применить</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cart-actions">
+                <a href="products.html" class="continue-shopping">
+                    <i class="fas fa-arrow-left"></i>
+                    Продолжить покупки
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-search"></i>
+                        <span>Search ALL</span>
+                    </div>
+                    <p class="footer-text">AI-агрегатор товаров с умным поиском. Находите всё в одном месте.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Навигация</h4>
+                    <a href="index.html" class="footer-link">Главная</a>
+                    <a href="products.html" class="footer-link">Товары</a>
+                    <a href="cart.html" class="footer-link">Корзина</a>
+                    <a href="about.html" class="footer-link">О проекте</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Помощь</h4>
+                    <a href="#" class="footer-link">Доставка и оплата</a>
+                    <a href="#" class="footer-link">Гарантия</a>
+                    <a href="#" class="footer-link">Контакты</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Контакты</h4>
+                    <p><i class="fas fa-envelope"></i> support@searchall.ru</p>
+                    <p><i class="fas fa-phone"></i> 8-988-128-54-72</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

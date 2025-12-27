@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search ALL - Главная страница</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<link rel="stylesheet" href="stil.css">
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-search"></i>
+                    <span>Search ALL</span>
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link active">Главная</a>
+                    <a href="products.html" class="nav-link">Товары</a>
+                    <a href="cart.html" class="nav-link">Корзина</a>
+                    <a href="about.html" class="nav-link">О проекте</a>
+                </nav>
+                
+                <div class="header-actions">
+                    <a href="cart.html" class="cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Найдите всё, что нужно</h1>
+                <p class="hero-subtitle">AI-агрегатор товаров с умным поиском</p>
+                <p class="hero-text">Более 1 000 000 товаров от 500+ магазинов в одном месте</p>
+                
+                <div class="search-container">
+                    <div class="search-box">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" class="search-input" placeholder="Что вы ищете? Например: игровой компьютер...">
+                        <button class="search-btn" onclick="window.location.href='products.html'">Найти</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные категории -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Популярные категории</h2>
+            <div class="categories-grid">
+                <a href="products.html?category=computers" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Компьютеры</h3>
+                    <p>Более 15,000 товаров</p>
+                </a>
+                
+                <a href="products.html?category=electronics" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Электроника</h3>
+                    <p>Более 25,000 товаров</p>
+                </a>
+                
+                <a href="products.html?category=home" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Для дома</h3>
+                    <p>Более 45,000 товаров</p>
+                </a>
+                
+                <a href="products.html?category=accessories" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3>Аксессуары</h3>
+                    <p>Более 32,000 товаров</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные товары -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Популярные товары</h2>
+                <a href="products.html" class="view-all">Смотреть все →</a>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Товар 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://ir.ozone.ru/s3/multimedia-1-x/7092872277.jpg" alt="Игровой ПК">
+                        <div class="product-badge sale">-22%</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Игровой ПК с RGB</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">4.5 (128)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">155 000 ₽</span>
+                            <span class="old-price">200 000 ₽</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="window.location.href='cart.html'">
+                            <i class="fas fa-shopping-cart"></i>
+                            В корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Товар 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=c928d3c44231252b2c662e65879ee969_l-16273769-images-thumbs&n=13" alt="Бутылка для воды">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Бутылка для воды</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">5.0 (256)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">890 ₽</span>
+                            <span class="old-price">1 200 ₽</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="window.location.href='cart.html'">
+                            <i class="fas fa-shopping-cart"></i>
+                            В корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Товар 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://avatars.mds.yandex.net/get-mpic/15199813/2a0000019832226276f710729bc0b3aeb5a2/orig" alt="Флешка">
+                        <div class="product-badge popular">Хит</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Флешка 32GB 3 в 1</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-count">4.0 (89)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">1 290 ₽</span>
+                            <span class="old-price">1 590 ₽</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="window.location.href='cart.html'">
+                            <i class="fas fa-shopping-cart"></i>
+                            В корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Товар 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://avatars.mds.yandex.net/get-mpic/15256585/2a00000197483e97efc5202af00f353bd1c9/orig" alt="Смартфон">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Смартфон 2024</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">4.7 (512)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">64 990 ₽</span>
+                            <span class="old-price">79 990 ₽</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="window.location.href='cart.html'">
+                            <i class="fas fa-shopping-cart"></i>
+                            В корзину
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="advantages">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают Search ALL</h2>
+            <div class="advantages-grid">
+                <div class="advantage">
+                    <div class="advantage-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-поиск</h3>
+                    <p>Умный поиск с пониманием контекста вашего запроса</p>
+                </div>
+                
+                <div class="advantage">
+                    <div class="advantage-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Мгновенно</h3>
+                    <p>Находим товары за доли секунды</p>
+                </div>
+                
+                <div class="advantage">
+                    <div class="advantage-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Безопасно</h3>
+                    <p>Защищенные платежи и гарантия на все товары</p>
+                </div>
+                
+                <div class="advantage">
+                    <div class="advantage-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h3>Лучшие цены</h3>
+                    <p>Сравниваем цены в разных магазинах</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-search"></i>
+                        <span>Search ALL</span>
+                    </div>
+                    <p class="footer-text">AI-агрегатор товаров с умным поиском. Находите всё в одном месте.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Навигация</h4>
+                    <a href="index.html" class="footer-link">Главная</a>
+                    <a href="products.html" class="footer-link">Товары</a>
+                    <a href="cart.html" class="footer-link">Корзина</a>
+                    <a href="about.html" class="footer-link">О проекте</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Помощь</h4>
+                    <a href="#" class="footer-link">Доставка и оплата</a>
+                    <a href="#" class="footer-link">Гарантия</a>
+                    <a href="#" class="footer-link">Контакты</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Контакты</h4>
+                    <p><i class="fas fa-envelope"></i> support@searchall.ru</p>
+                    <p><i class="fas fa-phone"></i> 8-988-128-54-72</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+              
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
